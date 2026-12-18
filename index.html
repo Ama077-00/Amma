@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b14">
+<title>AKHMAT PROKAT — Прокат в Архызе</title>
+<style>
+:root{--bg:#070b14;--panel:#0d1524;--blue:#278cff;--cyan:#62c7ff;--muted:#9aabc2;--white:#f5f8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{padding:24px 0;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:900;letter-spacing:2px;font-size:21px}.logo span{color:var(--cyan)}
+.pill{font-size:11px;letter-spacing:2px;color:var(--cyan);border:1px solid #23639c;padding:8px 12px;border-radius:30px}
+.hero{min-height:570px;display:flex;align-items:center;position:relative;overflow:hidden;padding:70px 0 90px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 40%,#123b68 0,transparent 48%),linear-gradient(130deg,#070b14 35%,#0b1c31 100%);z-index:0}
+.mountains{position:absolute;right:-5%;bottom:0;width:70%;height:62%;opacity:.55;background:linear-gradient(145deg,transparent 49%,#1d4b77 50% 63%,transparent 64%),linear-gradient(35deg,transparent 45%,#102d4b 46% 65%,transparent 66%);clip-path:polygon(0 100%,23% 38%,35% 64%,58% 5%,83% 70%,100% 30%,100% 100%)}
+.hero-content{position:relative;z-index:1;max-width:680px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:4px;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,82px);line-height:.98;margin:18px 0;font-weight:900;letter-spacing:-3px}h1 span{color:var(--cyan)}
+.lead{font-size:18px;line-height:1.6;color:#c0ccdc;max-width:560px}
+.btn{display:inline-flex;align-items:center;justify-content:center;margin-top:24px;padding:15px 22px;background:linear-gradient(110deg,#1675d1,#36a8ff);border-radius:8px;font-weight:800;box-shadow:0 10px 35px #0876d444}
+section{padding:70px 0}.section-title{font-size:34px;margin:0 0 12px}.sub{color:var(--muted);line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.card{background:linear-gradient(145deg,#101d30,#0a111e);border:1px solid #1c3450;border-radius:14px;padding:24px}.card h3{margin:0 0 10px}.price{font-size:27px;font-weight:900;color:var(--cyan)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:25px}.contact{background:#0d1727;border:1px solid #1d3858;border-radius:14px;padding:22px}.contact small{display:block;color:var(--muted);margin-bottom:10px}.number{font-size:21px;font-weight:800;letter-spacing:.5px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.actions a{padding:10px 14px;border-radius:7px;background:#152b45;border:1px solid #28547c;font-size:14px;font-weight:700}.actions a.whatsapp{background:#103b34;border-color:#1d765e}
+.note{margin-top:24px;padding:16px;border-left:3px solid var(--blue);background:#0b1421;color:#9eafc5;line-height:1.55;font-size:13px}
+footer{padding:28px 0;border-top:1px solid #1a2a3d;color:#8192a8;font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:700px){.hero{min-height:530px}.mountains{width:100%;opacity:.32}.cards,.contact-grid{grid-template-columns:1fr}section{padding:52px 0}header{gap:12px}.pill{font-size:9px}h1{letter-spacing:-2px}.number{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">AKHMAT <span>PROKAT</span></div><div class="pill">BETA VERSION</div></header>
+</div>
+<main>
+<section class="hero"><div class="mountains"></div><div class="wrap hero-content">
+<div class="eyebrow">АРХЫЗ · СОФИЙСКАЯ ПОЛЯНА</div>
+<h1>ПОКОРИ<br><span>ГОРЫ</span></h1>
+<p class="lead">AKHMAT PROKAT — проект проката для тех, кто хочет открыть для себя красоту гор Архыза и получить яркие впечатления.</p>
+<a class="btn" href="#contacts">Связаться с нами</a>
+</div></section>
+<section><div class="wrap">
+<div class="eyebrow">О ПРОЕКТЕ</div><h2 class="section-title">ТВОЁ ПРИКЛЮЧЕНИЕ НАЧИНАЕТСЯ ЗДЕСЬ</h2>
+<p class="sub">Планируем прокат в живописном месте — на Софийской поляне в Архызе. Подробности маршрутов и условия поездок уточняйте по телефону.</p>
+</div></section>
+<section><div class="wrap">
+<div class="eyebrow">СТОИМОСТЬ</div><h2 class="section-title">ВАРИАНТЫ ПРОКАТА</h2>
+<p class="sub">Предварительный диапазон цен — от 5 000 до 25 000 ₽.</p>
+<div class="cards">
+<div class="card"><h3>СТАРТ</h3><div class="price">от 5 000 ₽</div><p class="sub">Уточняйте доступные варианты по телефону.</p></div>
+<div class="card"><h3>МАРШРУТЫ</h3><div class="price">до 25 000 ₽</div><p class="sub">Стоимость зависит от выбранного предложения.</p></div>
+<div class="card"><h3>ПОДРОБНОСТИ</h3><div class="price">По запросу</div><p class="sub">Условия, длительность и наличие уточняйте у организаторов.</p></div>
+</div>
+<div class="note">Это предварительная версия сайта. Цены, доступность услуг и условия проката необходимо подтвердить у организаторов перед публикацией для клиентов.</div>
+</div></section>
+<section id="contacts"><div class="wrap">
+<div class="eyebrow">КОНТАКТЫ</div><h2 class="section-title">СВЯЖИТЕСЬ С НАМИ</h2>
+<p class="sub">Позвоните по одному из номеров или напишите в WhatsApp.</p>
+<div class="contact-grid">
+<div class="contact"><small>ПЕРВЫЙ НОМЕР · ЗВОНОК</small><div class="number">8 906 444-19-35</div><div class="actions"><a href="tel:+79064441935">Позвонить</a></div></div>
+<div class="contact"><small>ВТОРОЙ НОМЕР · ЗВОНОК И WHATSAPP</small><div class="number">8 (999) 417-12-48</div><div class="actions"><a href="tel:+79994171248">Позвонить</a><a class="whatsapp" href="https://wa.me/79994171248" target="_blank" rel="noopener">Написать в WhatsApp</a></div></div>
+</div>
+</div></section>
+</main>
+<div class="wrap"><footer><span>© AKHMAT PROKAT</span><span>Архыз · Софийская поляна</span><span>Бета-версия сайта</span></footer></div>
+</body></html>
